@@ -1,19 +1,19 @@
 <!-- ══════════════════════════  HEADER  ══════════════════════════ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:414868&height=220&section=header&text=Ritik%20Kumar&fontSize=64&fontColor=c0caf5&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20React%20%E2%80%A2%20Node&descAlignY=60&descSize=18&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:3a3d52,100:6272a4&height=220&section=header&text=Ritik%20Kumar&fontSize=64&fontColor=f8f8f2&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20React%20%E2%80%A2%20Node&descAlignY=60&descSize=18&animation=fadeIn" alt="header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=700&color=7AA2F7&center=true&vCenter=true&width=680&height=46&lines=Hi%2C+I'm+Ritik+%F0%9F%91%8B;Full+Stack+Developer;Currently+exploring+AI+%26+Machine+Learning;Welcome+to+my+corner+of+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=700&color=FF79C6&center=true&vCenter=true&width=680&height=46&lines=Hi%2C+I'm+Ritik+%F0%9F%91%8B;Full+Stack+Developer;Currently+exploring+AI+%26+Machine+Learning;Welcome+to+my+corner+of+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=R1T1KKUMAR&label=Profile%20Views&color=7aa2f7&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=R1T1KKUMAR&label=Profile%20Views&color=ff79c6&style=flat-square" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/R1T1KKUMAR?label=Followers&style=flat-square&color=7aa2f7" />
+  <img src="https://img.shields.io/github/followers/R1T1KKUMAR?label=Followers&style=flat-square&color=ff79c6" />
   &nbsp;
-  <img src="https://img.shields.io/github/stars/R1T1KKUMAR?label=Stars&style=flat-square&color=7aa2f7" />
+  <img src="https://img.shields.io/github/stars/R1T1KKUMAR?label=Stars&style=flat-square&color=ff79c6" />
 </p>
 
 &nbsp;
@@ -82,8 +82,8 @@ motto:      Build it, break it, understand it.
 <h2 align="center">📊 &nbsp;GitHub Statistics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R1T1KKUMAR&theme=tokyonight&hide_border=true&bg_color=1a1b27&include_all_commits=true&count_private=true&title_color=7aa2f7&icon_color=7aa2f7" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R1T1KKUMAR&theme=tokyonight&hide_border=true&bg_color=1a1b27&include_all_commits=true&count_private=true&layout=compact&title_color=7aa2f7" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R1T1KKUMAR&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R1T1KKUMAR&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
 </p>
 
 &nbsp;
@@ -97,7 +97,7 @@ motto:      Build it, break it, understand it.
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="quote" />
 </p>
 
 &nbsp;
@@ -105,5 +105,5 @@ motto:      Build it, break it, understand it.
 <!-- ══════════════════════════  FOOTER  ══════════════════════════ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:414868,50:24283b,100:1a1b27&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=20&fontColor=c0caf5&animation=twinkling" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6272a4,50:3a3d52,100:282a36&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=20&fontColor=f8f8f2&animation=twinkling" alt="footer" />
 </p>
