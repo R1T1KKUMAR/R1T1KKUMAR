@@ -1,109 +1,38 @@
-<!-- ══════════════════════════  HEADER  ══════════════════════════ -->
+<img src="./assets/mark.svg" width="17" alt=""> **`r1t1kkumar`** · [Portfolio](https://r1t1kkumar.github.io/) · [LinkedIn](https://www.linkedin.com/in/ritik-kumar-ba7931293/)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:3a3d52,100:6272a4&height=220&section=header&text=Ritik%20Kumar&fontSize=64&fontColor=f8f8f2&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20React%20%E2%80%A2%20Node&descAlignY=60&descSize=18&animation=fadeIn" alt="header" />
-</p>
+[![My GitHub contribution calendar in the dusk sky above a pixel city](https://raw.githubusercontent.com/R1T1KKUMAR/R1T1KKUMAR/output/skyline.svg)](https://github.com/R1T1KKUMAR/R1T1KKUMAR/blob/main/.github/skyline.py)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=700&color=FF79C6&center=true&vCenter=true&width=680&height=46&lines=Hi%2C+I'm+Ritik+%F0%9F%91%8B;Full+Stack+Developer;Currently+exploring+AI+%26+Machine+Learning;Welcome+to+my+corner+of+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+# Ritik Kumar
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=R1T1KKUMAR&label=Profile%20Views&color=ff79c6&style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/R1T1KKUMAR?label=Followers&style=flat-square&color=ff79c6" />
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/R1T1KKUMAR?label=Stars&style=flat-square&color=ff79c6" />
-</p>
+**`Full Stack Developer`** · [Get&nbsp;in&nbsp;touch](#get-in-touch)
 
-&nbsp;
+I'm a full stack developer based in India.
+I like building things end to end, from APIs to interfaces.
+Lately I've been pulled into AI and machine learning, and I enjoy figuring out how models work under the hood.
 
-<!-- ══════════════════════════  ABOUT  ══════════════════════════ -->
+## What I work with
 
-<table align="center" border="0">
-  <tr>
-    <td width="55%" valign="top">
+I build full-stack projects with React and Node.js.
+My toolkit also covers Express, MySQL, MongoDB and PostgreSQL.
+The languages I use are Python, Java, JavaScript, HTML and CSS.
 
-### &nbsp;🧑‍💻 &nbsp;About Me
+I'm exploring model training and applied data science with TensorFlow and PyTorch.
+Around the code, I use Git, Docker, VS Code and Postman.
 
-I'm a **Full Stack Developer** from India 🇮🇳 who likes building things end to end — from APIs to interfaces. Lately I've been pulled into the world of **AI/ML** and enjoy figuring out how models actually work under the hood.
+My motto is *build it, break it, understand it*.
+Most bugs disappear after I explain them out loud.
 
-```yaml
-role:       Full Stack Developer
-location:   India
-learning:   AI • Machine Learning
-focus:      Web Apps • APIs • Models
-motto:      Build it, break it, understand it.
-```
+<details>
+<summary>How the dusk sky works</summary>
 
-- 🔭 Building full-stack projects with React & Node
-- 🌱 Exploring **AI/ML**, model training, and applied data science
-- 💬 Ask me about **JavaScript**, **React**, or **Python**
-- ⚡ Fun fact: most bugs disappear after explaining them out loud
+Each square above the city represents a day of GitHub contributions.
+A [daily workflow](https://github.com/R1T1KKUMAR/R1T1KKUMAR/blob/main/.github/workflows/snake.yml) turns the calendar into a snake animation, then a [Python script](https://github.com/R1T1KKUMAR/R1T1KKUMAR/blob/main/.github/skyline.py) places it over the artwork.
 
-</td>
-    <td width="45%" align="center" valign="top">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340" alt="coding" />
-      <br/><br/>
-      <a href="https://instagram.com/your_instagram_handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-      <a href="https://www.linkedin.com/in/ritik-kumar-ba7931293/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-      <br/>
-      <a href="https://x.com/your_x_handle"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white"/></a>
-      <a href="https://github.com/R1T1KKUMAR"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-    </td>
-  </tr>
-</table>
+</details>
 
-&nbsp;
+## Get in touch
 
-<!-- ══════════════════════════  TECH STACK  ══════════════════════════ -->
+Ask me about JavaScript, React or Python.
+Reach me on [LinkedIn](https://www.linkedin.com/in/ritik-kumar-ba7931293/).
 
-<h2 align="center">🧰 &nbsp;Tech Arsenal</h2>
-
-<p align="center">
-  <em>Languages</em><br/>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
-</p>
-
-<p align="center">
-  <em>Frameworks &nbsp;·&nbsp; Databases</em><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql,mongodb,postgres" />
-</p>
-
-<p align="center">
-  <em>AI / ML &nbsp;·&nbsp; Tools</em><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,git,docker,vscode,postman" />
-</p>
-
-&nbsp;
-
-<!-- ══════════════════════════  STATS  ══════════════════════════ -->
-
-<h2 align="center">📊 &nbsp;GitHub Statistics</h2>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R1T1KKUMAR&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R1T1KKUMAR&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
-</p>
-
-&nbsp;
-
-<!-- ══════════════════════════  SNAKE + QUOTE  ══════════════════════════ -->
-
-<h2 align="center">🐍 &nbsp;Watch My Contributions Get Eaten</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake" />
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="quote" />
-</p>
-
-&nbsp;
-
-<!-- ══════════════════════════  FOOTER  ══════════════════════════ -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6272a4,50:3a3d52,100:282a36&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=20&fontColor=f8f8f2&animation=twinkling" alt="footer" />
-</p>
+[Repositories ↗](https://github.com/R1T1KKUMAR?tab=repositories)
